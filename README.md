@@ -58,4 +58,4 @@ NEXT_PUBLIC_SUPABASE_ANON_KEY=...
 
 ## Author
 
-Srinivas
+Srinivas Boddupalli
